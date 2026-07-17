@@ -1,0 +1,28 @@
+:root{
+
+--primary:#2563EB;
+--primary-dark:#1D4ED8;
+--secondary:#60A5FA;
+
+--background:#F8FAFC;
+--surface:#FFFFFF;
+
+--text:#0F172A;
+--text-light:#64748B;
+
+--border:#E2E8F0;
+
+--gradient:
+linear-gradient(
+135deg,
+#2563EB 0%,
+#3B82F6 50%,
+#60A5FA 100%
+);
+
+--shadow:
+0 20px 45px rgba(37,99,235,.12);
+
+--radius:24px;
+
+}

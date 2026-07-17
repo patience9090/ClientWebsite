@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap");
+
+@import "./styles/variables.css";
+@import "./styles/global.css";
+@import "./styles/animations.css";
+@import "./styles/utilities.css";
+
+h1,h2,h3,h4{
+
+font-family:"Poppins",sans-serif;
+
+}

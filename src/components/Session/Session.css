@@ -1,0 +1,41 @@
+.session{
+    padding:120px 8%;
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+    text-align:center;
+    color:white;
+    border-radius:40px;
+    margin:80px 8%;
+}
+
+.session span{
+    display:block;
+    font-weight:700;
+    letter-spacing:2px;
+    margin-bottom:20px;
+    color:#DBEAFE;
+}
+
+.session h2{
+    font-size:52px;
+    max-width:700px;
+    margin:0 auto 25px;
+    line-height:1.2;
+}
+
+.session p{
+    max-width:650px;
+    margin:0 auto 40px;
+    color:#E0F2FE;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.session .primary-btn{
+    background:white;
+    color:#2563EB;
+    box-shadow:none;
+}
+
+.session .primary-btn:hover{
+    background:#F8FAFC;
+}
